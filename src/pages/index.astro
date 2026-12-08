@@ -1,7 +1,99 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+import { Image } from 'astro:assets';
+import santanderFoundationCover from '../assets/santander-foundation-cover.webp';
+import oqoCover from '../assets/oqo-cover.webp';
+import evokeCreativeCover from '../assets/evoke-creative-cover.webp';
+
+import { Icon } from "astro-icon/components";
 ---
 
 <Layout title="Home">
-	Content
+	<section class="my-2xl">
+		<div class="container">
+			<h1>Hello,</h1>
+
+			<p>I'm Elizabeth, a frontend developer who loves bringing digital projects to life.</p>
+		</div>
+	</section>
+
+	<section class="my-2xl">
+		<div class="container">
+			<h2>Work</h2>
+			
+			<div class="grid grid-cols-1 gap-md mt-sm lg:grid-cols-2 xl:grid-cols-3">
+				<div class="flex flex-col items-start gap-xs p-sm bg-grey rounded-xl">
+					<Image src={santanderFoundationCover} class="w-full rounded-xl" alt="Santander Foundation UK's homepage." />
+
+					<h3>Santander Foundation</h3>
+
+					<ul class="flex flex-wrap gap-2">
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Website</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">WordPress</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Lead developer</li>
+					</ul>
+
+					<p>Charitable foundation empowering young people through financial education and literacy.</p>
+
+					<a href="https://santanderfoundation.org.uk" class="button mt-auto" target="_blank">Website</a>
+				</div>
+
+				<div class="flex flex-col items-start gap-xs p-sm bg-grey rounded-xl">
+					<Image src={oqoCover} class="w-full rounded-xl" alt="OQO's homepage." />
+
+					<h3>OQO</h3>
+
+					<ul class="flex flex-wrap gap-2">
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Website, email</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Shopify</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Frontend developer</li>
+					</ul>
+
+					<p>Functional wellness brand supporting hydration, gut health, energy and sleep.</p>
+
+					<a href="https://oqolife.com" class="button mt-auto" target="_blank">Website</a>
+				</div>
+
+				<div class="flex flex-col items-start gap-xs p-sm bg-grey rounded-xl">
+					<Image src={evokeCreativeCover} class="w-full rounded-xl" alt="Evoke Creative's homepage." />
+
+					<h3>Evoke Creative</h3>
+
+					<ul class="flex flex-wrap gap-2">
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Website</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">HubSpot</li>
+						<li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">Lead developer</li>
+					</ul>
+
+					<p>Digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences.</p>
+
+					<a href="https://www.evoke-creative.com" class="button mt-auto" target="_blank">Website</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="my-2xl">
+		<div class="container">
+			<h2>About me</h2>
+
+			<ul class="mt-sm flex flex-col gap-4">
+				<li class="flex gap-3">
+					<Icon name="paw-print" class="flex-none w-7 h-7 text-pink" />
+					<p>I have two cats - Phoebe and Rowena (Beebs and Bean for short).</p>
+				</li>
+
+				<li class="flex gap-3">
+					<Icon name="yarn" class="flex-none w-7 h-7 text-pink" />
+					<p>An ideal day for me would be a walk followed by a pub lunch and an evening crocheting.</p>
+				</li>
+
+				<li class="flex gap-3">
+					<Icon name="books" class="flex-none w-7 h-7 text-pink" />
+					<p>My current favourite book is <em>Dungeon Crawler Carl</em> by Matt Dinniman.</p>
+				</li>
+			</ul>
+		</div>
+	</section>
 </Layout>
