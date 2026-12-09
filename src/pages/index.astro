@@ -6,38 +6,38 @@ import { Icon } from "astro-icon/components";
 ---
 
 <Layout title="Elizabeth Cornforth | Frontend Developer">
-	<section class="my-2xl">
+	<section class="my-2xl" data-reveal>
 		<div class="container">
-			<h1>Hello,</h1>
+			<h1 data-slide-in>Hello,</h1>
 
-			<p>I'm Elizabeth, a frontend developer who loves bringing digital projects to life.</p>
+			<p data-slide-in>I'm Elizabeth, a frontend developer who loves bringing digital projects to life.</p>
 		</div>
 	</section>
 
-	<section class="my-2xl">
+	<section class="my-2xl" data-reveal>
 		<div class="container">
-			<h2>Work</h2>
+			<h2 data-slide-in>Work</h2>
 
 			<CardSlider />
 		</div>
 	</section>
 
-	<section class="my-2xl">
+	<section class="my-2xl" data-reveal>
 		<div class="container">
-			<h2>About me</h2>
+			<h2 data-slide-in>About me</h2>
 
 			<ul class="mt-sm flex flex-col gap-4">
-				<li class="flex gap-3">
+				<li class="flex gap-3" data-slide-in>
 					<Icon name="paw-print" class="flex-none w-7 h-7 text-pink" />
 					<p>I have two cats - Phoebe and Rowena (Beebs and Bean for short).</p>
 				</li>
 
-				<li class="flex gap-3">
+				<li class="flex gap-3" data-slide-in>
 					<Icon name="yarn" class="flex-none w-7 h-7 text-pink" />
 					<p>An ideal day for me would be a walk followed by a pub lunch and an evening crocheting.</p>
 				</li>
 
-				<li class="flex gap-3">
+				<li class="flex gap-3" data-slide-in>
 					<Icon name="books" class="flex-none w-7 h-7 text-pink" />
 					<p>My current favourite book is <em>Dungeon Crawler Carl</em> by Matt Dinniman.</p>
 				</li>
@@ -45,3 +45,35 @@ import { Icon } from "astro-icon/components";
 		</div>
 	</section>
 </Layout>
+
+<script>
+	import { gsap } from 'gsap';
+	import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+	gsap.registerPlugin(ScrollTrigger);
+
+	const sections = document.querySelectorAll('[data-reveal]');
+
+	sections.forEach(section => {
+		const elements = section.querySelectorAll('[data-slide-in]');
+
+		let tl = gsap.timeline({
+			scrollTrigger: {
+				trigger: section,
+				start: 'top bottom'
+			}
+		});
+
+		tl.from(section, {
+			autoAlpha: 0,
+			duration: 0.2
+		})
+
+		tl.from(elements, {
+			y: 10,
+			opacity: 0,
+			stagger: 0.2
+		})
+	})
+
+</script>
