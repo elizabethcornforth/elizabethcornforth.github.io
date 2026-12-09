@@ -15,10 +15,10 @@
     --font-sans: "Inter", sans-serif;
 
     --color-stone: #FCF5F2;
-    --color-brown: #33272A;
-    --color-pink: #EF98AD;
     --color-grey: #EAE1DD;
+    --color-pink: #EF98AD;
     --color-purple: #7F414E;
+    --color-brown: #33272A;
 
     --spacing-2xs: 0.5rem; /* 8px */
     --spacing-xs: 1rem; /* 16px */
@@ -30,7 +30,7 @@
 }
 
 @utility container {
-  @apply px-sm mx-auto;
+  @apply px-sm mx-auto max-w-[85rem];
 }
 
 @utility button {
@@ -57,4 +57,30 @@ h2 {
 
 h3 {
   @apply text-lg;
+}
+
+/******** Third Party ********/
+
+/* Swiper */
+
+.swiper {
+    .swiper-slide {
+        @apply h-auto;
+    }
+
+    .swiper-pagination {
+        @apply flex items-center justify-center gap-2xs mt-md;
+    }
+
+    .swiper-pagination:not(:has(.swiper-pagination-bullet:nth-child(2))) {
+        @apply hidden;
+    }
+    
+    .swiper-pagination-bullet {
+        @apply w-4 h-4 rounded-full bg-grey cursor-pointer;
+    }
+
+    .swiper-pagination-bullet-active {
+        @apply bg-purple;
+    }
 }

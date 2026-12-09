@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+
+const {
+    imgRef,
+    imgAlt,
+    title,
+    badges = [],
+    description = [],
+    linkUrl,
+    linkText
+} = Astro.props;
+---
+    
+<div class="flex flex-col items-start gap-xs min-h-full p-sm bg-grey rounded-xl">
+    <Image src={imgRef} class="w-full rounded-xl" alt="{imgAlt}" />
+
+    <h3>{title}</h3>
+
+    <ul class="flex flex-wrap gap-2">
+        {badges.map((badge) => (
+            <li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">{badge}</li>
+        ))}
+    </ul>
+
+    {description.map((paragraph) => (
+        <p>{paragraph}</p>
+    ))}
+
+    <a href="{linkUrl}" class="button mt-auto" target="_blank" rel="noopner noreferrer">{linkText}</a>
+</div>

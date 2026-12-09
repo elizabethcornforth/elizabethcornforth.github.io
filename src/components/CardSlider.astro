@@ -1,0 +1,81 @@
+---
+import 'swiper/css';
+import Card from '../components/Card.astro';
+
+import santanderFoundationCover from '../assets/santander-foundation-cover.webp';
+import oqoCover from '../assets/oqo-cover.webp';
+import evokeCreativeCover from '../assets/evoke-creative-cover.webp';
+
+const cards = [
+    {
+        title: 'Santander Foundation UK',
+        imgRef: santanderFoundationCover,
+        imgAlt: 'Santander Foundation UK\'s homepage.',
+        badges: ['WordPress', 'Lead developer'],
+        description: [
+            'A website build for a charitable foundation empowering young people through financial education and literacy. Developed using a custom WordPress block theme.'
+        ],        
+        linkUrl: 'https://santanderfoundation.org.uk',
+        linkText: 'Visit website'
+    },
+    {
+        title: 'OQO',
+        imgRef: oqoCover,
+        imgAlt: 'OQO\'s homepage.',
+        badges: ['Shopify', 'Frontend developer'],
+        description: [
+            'An e-commerce website for a functional wellness brand supporting everyday wellbeing. Built on a bespoke Shopify theme, with Klaviyo powering email flows and marketing campaigns.'
+        ],
+        linkUrl: 'https://oqolife.com',
+        linkText: 'Visit website'
+    },
+    {
+        title: 'Evoke Creative',
+        imgRef: evokeCreativeCover,
+        imgAlt: 'Evoke Creative\'s homepage.',
+        badges: ['HubSpot', 'Lead developer'],
+        description: [
+            'A website build for a digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences. Developed using a bespoke HubSpot theme.'
+        ],
+        linkUrl: 'https://www.evoke-creative.com',
+        linkText: 'Visit website'
+    }
+]
+---
+
+<div class="swiper mt-sm">
+    <div class="swiper-wrapper">
+        {cards.map((card) => (
+            <div class="swiper-slide">
+                <Card {...card} />
+            </div>
+        ))}
+    </div>
+
+    <div class="swiper-pagination"></div>
+</div>
+
+<script>
+    import Swiper from 'swiper';
+    import { Pagination } from 'swiper/modules';
+
+    new Swiper('.swiper', {
+        modules: [Pagination],
+
+        slidesPerView: 1,
+        spaceBetween: 32,
+        breakpoints: {
+            768: {
+                slidesPerView: 2
+            },
+            1280: {
+                slidesPerView: 3
+            }
+        },
+
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true
+        }
+    });
+</script>
