@@ -6,42 +6,69 @@ import { Icon } from "astro-icon/components";
 ---
 
 <Layout title="Elizabeth Cornforth | Frontend Developer">
-	<section class="my-2xl" data-reveal>
+	<section class="py-2xl bg-cream" data-reveal>
 		<div class="container">
-			<h1 data-slide-in>Hello,</h1>
+			<h1 data-slide-in>Elizabeth Cornforth</h1>
 
-			<p data-slide-in>I'm Elizabeth, a frontend developer who loves bringing digital projects to life.</p>
+			<h3 class="mt-2xs" data-slide-in>Front End Web Developer</h3>
+
+			<div class="mt-md max-w-[48rem]" data-slide-in>
+				<p>Web developer with over 10 years of experience in agency environments providing bespoke solutions for a wide range of clients. Passionate about building beautiful, functional websites that have best practices, performance and accessibility built in.</p>
+			</div>
 		</div>
 	</section>
 
 	<section class="my-2xl" data-reveal>
 		<div class="container">
-			<h2 data-slide-in>Work</h2>
+			<h2 data-slide-in>Latest projects</h2>
 
 			<CardSlider />
 		</div>
 	</section>
 
-	<section class="my-2xl" data-reveal>
+	<section class="py-2xl bg-cream" data-reveal>
 		<div class="container">
 			<h2 data-slide-in>About me</h2>
 
-			<ul class="mt-sm flex flex-col gap-4">
-				<li class="flex gap-3" data-slide-in>
-					<Icon name="paw-print" class="flex-none w-7 h-7 text-pink" />
-					<p>I have two cats - Phoebe and Rowena (Beebs and Bean for short).</p>
+			<ul class="mt-sm flex flex-col gap-xs max-w-[48rem]">
+				<li class="flex gap-xs" data-slide-in>
+					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
+						<Icon name="paw-print" class="w-5 h-5 text-cream" />
+					</div>
+
+					<p>I have two cats, Phoebe and Rowena (Beebs and Bean for short).</p>
 				</li>
 
 				<li class="flex gap-3" data-slide-in>
-					<Icon name="yarn" class="flex-none w-7 h-7 text-pink" />
-					<p>An ideal day for me would be a walk followed by a pub lunch and an evening crocheting.</p>
+					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
+						<Icon name="yarn" class="w-5 h-5 text-cream" />
+					</div>
+
+					<p>Crochet is my latest fixation, with an army of amigurumi creatures to show for it.</p>
 				</li>
 
 				<li class="flex gap-3" data-slide-in>
-					<Icon name="books" class="flex-none w-7 h-7 text-pink" />
+					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
+						<Icon name="books" class="w-5 h-5 text-cream" />
+					</div>
+
 					<p>My current favourite book is <em>Dungeon Crawler Carl</em> by Matt Dinniman.</p>
 				</li>
 			</ul>
+		</div>
+	</section>
+
+	<section class="py-2xl bg-brown text-stone" data-reveal>
+		<div class="container">
+			<h2 data-slide-in>Contact</h2>
+
+			<div class="flex flex-wrap flex-col justify-between gap-sm mt-sm md:flex-row" data-slide-in>
+				<a href="https://www.linkedin.com/in/elizabeth-cornforth-4a5133106/" class="underline underline-offset-3" target="_blank">LinkedIn</a>
+
+				<span class="text-sm">
+					Design by <a href="https://www.figma.com/proto/Tut0Ga6P7ZtlGNrmbvZgnq/Portfolio?node-id=80-456&viewport=-10975%2C-615%2C2.49&t=ebJwrfhYa7C1IIcg-8&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=80%3A456&page-id=0%3A1&hide-ui=1" class="underline underline-offset-3" target="_blank">Heather Brown</a>
+				</span>
+			</div>
 		</div>
 	</section>
 </Layout>

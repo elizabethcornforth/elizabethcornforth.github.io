@@ -12,14 +12,14 @@ const {
 } = Astro.props;
 ---
     
-<div class="flex flex-col items-start gap-xs min-h-full p-sm bg-grey rounded-xl">
-    <Image src={imgRef} class="w-full rounded-xl" alt={imgAlt} />
+<div class="flex flex-col items-start gap-xs min-h-full p-xs bg-cream rounded-2xl">
+    <Image src={imgRef} class="w-full rounded-2xl" alt={imgAlt} />
 
     <h3>{title}</h3>
 
-    <ul class="flex flex-wrap gap-2">
+    <ul class="flex flex-wrap gap-2xs">
         {badges.map((badge) => (
-            <li class="px-xs py-1 bg-stone rounded-full font-serif font-medium leading-tight">{badge}</li>
+            <li class="px-xs py-2xs bg-stone rounded-full text-sm font-semibold leading-none uppercase">{badge}</li>
         ))}
     </ul>
 

@@ -1,23 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
 @import "tailwindcss";
 
 /******** Theme ********/
 
 @theme {
     --text-sm: 0.875rem; /* 14px */
-    --text-base: 1rem; /* 16px */
-    --text-md: 1.125rem; /* 18px */
-    --text-lg: clamp(1.75rem, 1.679rem + 0.357vw, 2rem); /* 32px|28px */
-    --text-xl: clamp(2rem, 1.857rem + 0.714vw, 2.5rem); /* 40px|32px */
-    --text-2xl: clamp(2.5rem, 2.357rem + 0.714vw, 3rem); /* 48px|40px */
+    --text-md: clamp(1rem, 0.964rem + 0.179vw, 1.125rem); /* 18px|16px */
+    --text-lg: clamp(1.25rem, 1.107rem + 0.714vw, 1.75rem); /* 24px|20px */
+    --text-xl: clamp(2rem, 1.857rem + 0.714vw, 2.5rem); /* 48px|32px */
+    --text-2xl: clamp(3rem, 1.571rem + 7.143vw, 8rem); /* 128px|48px */
 
-    --font-serif: "Cormorant Garamond", serif;
-    --font-sans: "Inter", sans-serif;
+    --font-serif: "Gloock", serif;
+    --font-sans: "Schibsted Grotesk", sans-serif;
 
-    --color-stone: #FCF5F2;
-    --color-grey: #EAE1DD;
-    --color-pink: #EF98AD;
-    --color-purple: #7F414E;
+    --color-stone: #F8F4F2;
+    --color-cream: #E5DAD1;
+    --color-pink: #D65872;
     --color-brown: #33272A;
 
     --spacing-2xs: 0.5rem; /* 8px */
@@ -30,33 +28,29 @@
 }
 
 @utility container {
-  @apply px-sm mx-auto max-w-[85rem];
+  @apply px-md mx-auto max-w-[85rem];
 }
 
 @utility button {
-  @apply px-sm py-1.5 rounded-full border border-current bg-purple text-stone transition-colors duration-300 hover:bg-transparent hover:border-purple hover:text-purple;
+  @apply px-sm py-2xs rounded-full border border-pink bg-pink text-stone font-semibold leading-tight uppercase transition-colors duration-300 hover:border-pink hover:bg-stone hover:text-pink;
 }
 
 body {
-  @apply bg-stone text-base text-brown;
+  @apply bg-stone text-brown text-md font-medium;
 }
 
 /******** Elements ********/
 
-h1, h2, h3 {
-  @apply font-serif font-medium leading-tight;
-}
-
 h1 {
-  @apply text-2xl;
+  @apply text-2xl font-serif leading-[1.1];
 }
 
 h2 {
-  @apply text-xl;
+  @apply text-xl font-serif leading-tight;
 }
 
 h3 {
-  @apply text-lg;
+  @apply text-lg font-semibold leading-tight;
 }
 
 /******** Third Party ********/
@@ -75,7 +69,7 @@ h3 {
     }
 
     .swiper-pagination {
-        @apply flex items-center justify-center gap-2xs mt-md;
+        @apply flex items-center justify-center gap-xs mt-md;
     }
 
     .swiper-pagination:not(:has(.swiper-pagination-bullet:nth-child(2))) {
@@ -83,10 +77,10 @@ h3 {
     }
     
     .swiper-pagination-bullet {
-        @apply w-4 h-4 rounded-full bg-grey cursor-pointer;
+        @apply w-4 h-4 rounded-full bg-cream cursor-pointer;
     }
 
     .swiper-pagination-bullet-active {
-        @apply bg-purple;
+        @apply bg-pink;
     }
 }
