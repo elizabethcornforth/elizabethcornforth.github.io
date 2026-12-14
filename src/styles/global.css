@@ -7,7 +7,7 @@
     --text-sm: 0.875rem; /* 14px */
     --text-md: clamp(1rem, 0.964rem + 0.179vw, 1.125rem); /* 18px|16px */
     --text-lg: clamp(1.25rem, 1.107rem + 0.714vw, 1.75rem); /* 24px|20px */
-    --text-xl: clamp(2rem, 1.857rem + 0.714vw, 2.5rem); /* 48px|32px */
+    --text-xl: clamp(2rem, 1.714rem + 1.429vw, 3rem); /* 48px|32px */
     --text-2xl: clamp(3rem, 1.571rem + 7.143vw, 8rem); /* 128px|48px */
 
     --font-serif: "Gloock", serif;
