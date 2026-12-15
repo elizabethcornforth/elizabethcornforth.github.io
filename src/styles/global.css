@@ -42,7 +42,7 @@ body {
 /******** Elements ********/
 
 h1 {
-  @apply text-2xl font-serif leading-[1.1];
+  @apply text-2xl font-serif leading-none;
 }
 
 h2 {
