@@ -13,9 +13,11 @@ const {
 ---
     
 <div class="flex flex-col items-start gap-xs min-h-full p-xs bg-cream rounded-2xl">
-    <Image src={imgRef} class="w-full rounded-2xl" alt={imgAlt} />
+    <a href={linkUrl}>
+        <Image src={imgRef} class="w-full rounded-2xl" alt={imgAlt} />
+    </a>
 
-    <h3>{title}</h3>
+    <a href={linkUrl}><h3>{title}</h3></a>
 
     <ul class="flex flex-wrap gap-2xs">
         {badges.map((badge) => (
@@ -27,5 +29,5 @@ const {
         <p>{paragraph}</p>
     ))}
 
-    <a href={linkUrl} class="button mt-auto" target="_blank" rel="noopner noreferrer">{linkText}</a>
+    <a href={linkUrl} class="button mt-auto">{linkText}</a>
 </div>

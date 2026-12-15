@@ -53,6 +53,18 @@ h3 {
   @apply text-lg font-semibold leading-tight;
 }
 
+p + p {
+  @apply mt-xs;
+}
+
+.divided-list {
+  @apply flex flex-wrap gap-y-xs;
+
+  li:not(:last-child)::after {
+    @apply content-[''] inline-block mx-sm w-px h-4 bg-current align-middle;
+  }
+}
+
 /******** Third Party ********/
 
 /* GSAP */
