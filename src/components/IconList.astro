@@ -1,0 +1,17 @@
+---
+import { Icon } from "astro-icon/components";
+
+const { items = [] } = Astro.props;
+---
+            
+<ul class="mt-sm flex flex-col gap-xs max-w-[48rem]">
+    {items.map((item) => (
+        <li class="flex gap-3" data-slide-in>
+            <div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
+                <Icon name={item.iconRef} class="w-5 h-5 text-cream" />
+            </div>
+
+            <p set:html={item.text} />
+        </li>
+    ))}
+</ul>

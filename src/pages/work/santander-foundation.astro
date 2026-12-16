@@ -1,58 +1,24 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
-import { Icon } from "astro-icon/components";
 
 import hero from '../../assets/santander-foundation-cover.webp';
 ---
 
 <Layout title="Santander UK Foundation | Case Study by Elizabeth Cornforth">
-	<section class="py-2xl bg-cream" data-reveal>
-		<div class="container">
-			<a href="/" class="mb-xs text-sm flex items-center gap-2xs font-semibold leading-none uppercase" data-slide-in>
-				<Icon name="arrow-left" class="flex-none w-4 h-4" />
-				Return home
-			</a>
-
-			<h1 data-slide-in>Santander UK Foundation</h1>
-
-			<div class="grid grid-cols-1 gap-xl mt-sm md:grid-cols-3">
-				<div class="max-w-[48rem] md:col-span-2" data-slide-in>
-					<p>Website build for a registered charity focused on making the Further Education system fairer for young people.</p>
+	<CaseStudyHeader
+		title="Santander UK Foundation" 
+		launchDate="November 2023"
+		role="Lead Developer"
+		technologies="HubSpot"
+		websiteURL="https://santanderfoundation.org.uk"
+	>
+		<p>Website build for a registered charity focused on making the Further Education system fairer for young people.</p>
 				
-					<p>Built using a bespoke WordPress block theme.</p>
-				</div>
-
-				<div class="grid grid-cols-2 gap-sm text-sm md:grid-cols-1">
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Launched</p>
-
-						<p>November 2026</p>
-					</div>
-
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Role</p>
-
-						<p>Lead Developer</p>
-					</div>
-
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Technologies</p>
-
-						<p>WordPress</p>
-					</div>
-
-					<div data-slide-in>
-						<a href="https://santanderfoundation.org.uk" class="flex items-center gap-2xs -mt-px font-semibold leading-none uppercase" target="_blank" rel="noopner noreferrer">
-							Visit website
-							<Icon name="arrow-square-out" class="flex-none relative -top-px w-4 h-4" />
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+		<p>Built using a bespoke WordPress block theme.</p>
+	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">

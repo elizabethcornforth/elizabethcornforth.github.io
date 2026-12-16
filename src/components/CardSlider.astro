@@ -2,45 +2,9 @@
 import 'swiper/css';
 import Card from '../components/Card.astro';
 
-import santanderFoundationCover from '../assets/santander-foundation-cover.webp';
-import oqoCover from '../assets/oqo-cover.webp';
-import evokeCreativeCover from '../assets/evoke-creative-cover.webp';
-
-const cards = [
-    {
-        title: 'Santander UK Foundation',
-        imgRef: santanderFoundationCover,
-        imgAlt: 'Santander UK Foundation\'s homepage.',
-        badges: ['WordPress', 'Website'],
-        description: [
-            'Website build for a charitable foundation empowering young people through financial education and literacy.'
-        ],        
-        linkUrl: '/work/santander-foundation',
-        linkText: 'Read case study'
-    },
-    {
-        title: 'OQO',
-        imgRef: oqoCover,
-        imgAlt: 'OQO\'s homepage.',
-        badges: ['Shopify', 'Website', 'Email'],
-        description: [
-            'E-commerce build and email marketing for a functional wellness brand supporting everyday wellbeing.'
-        ],
-        linkUrl: '/work/oqo',
-        linkText: 'Read case study'
-    },
-    {
-        title: 'Evoke Creative',
-        imgRef: evokeCreativeCover,
-        imgAlt: 'Evoke Creative\'s homepage.',
-        badges: ['HubSpot', 'Website'],
-        description: [
-            'Website build for a digital solutions provider delivering immersive experiences in retail and hospitality.'
-        ],
-        linkUrl: '/work/evoke-creative',
-        linkText: 'Read case study'
-    }
-]
+const { 
+    cards = [] 
+} = Astro.props;
 ---
 
 <div class="swiper mt-sm">

@@ -1,8 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
-
 import CardSlider from '../components/CardSlider.astro';
-import { Icon } from "astro-icon/components";
+import IconList from '../components/IconList.astro';
+
+import santanderFoundationCover from '../assets/santander-foundation-cover.webp';
+import oqoCover from '../assets/oqo-cover.webp';
+import evokeCreativeCover from '../assets/evoke-creative-cover.webp';
 ---
 
 <Layout title="Elizabeth Cornforth | Front End Developer">
@@ -22,7 +25,37 @@ import { Icon } from "astro-icon/components";
 		<div class="container">
 			<h2 data-slide-in>Latest projects</h2>
 
-			<CardSlider />
+			<CardSlider 
+			    cards={[
+      				{
+						title: 'Santander UK Foundation',
+						imgRef: santanderFoundationCover,
+						imgAlt: 'Santander UK Foundation\'s homepage.',
+						badges: ['WordPress', 'Website'],
+						description: ['Website build for a charitable foundation empowering young people through financial education and literacy.'],        
+						linkUrl: '/work/santander-foundation',
+						linkText: 'Read case study'
+					},
+					{
+						title: 'OQO',
+						imgRef: oqoCover,
+						imgAlt: 'OQO\'s homepage.',
+						badges: ['Shopify', 'Website', 'Email'],
+						description: ['E-commerce build and email marketing for a functional wellness brand supporting everyday wellbeing.'],
+						linkUrl: '/work/oqo',
+						linkText: 'Read case study'
+					},
+					{
+						title: 'Evoke Creative',
+						imgRef: evokeCreativeCover,
+						imgAlt: 'Evoke Creative\'s homepage.',
+						badges: ['HubSpot', 'Website'],
+						description: ['Website build for a digital solutions provider delivering immersive experiences in retail and hospitality.'],
+						linkUrl: '/work/evoke-creative',
+						linkText: 'Read case study'
+					}
+				]}
+			/>
 		</div>
 	</section>
 
@@ -30,31 +63,22 @@ import { Icon } from "astro-icon/components";
 		<div class="container">
 			<h2 data-slide-in>About me</h2>
 
-			<ul class="mt-sm flex flex-col gap-xs max-w-[48rem]">
-				<li class="flex gap-3" data-slide-in>
-					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
-						<Icon name="paw-print" class="w-5 h-5 text-cream" />
-					</div>
-
-					<p>I have two cats, Phoebe and Rowena (Beebs and Bean for short).</p>
-				</li>
-
-				<li class="flex gap-3" data-slide-in>
-					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
-						<Icon name="yarn" class="w-5 h-5 text-cream" />
-					</div>
-
-					<p>Crochet is my latest fixation, with an army of amigurumi creatures to show for it.</p>
-				</li>
-
-				<li class="flex gap-3" data-slide-in>
-					<div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
-						<Icon name="books" class="w-5 h-5 text-cream" />
-					</div>
-
-					<p>My current favourite book is <em>Dungeon Crawler Carl</em> by Matt Dinniman.</p>
-				</li>
-			</ul>
+			<IconList 
+			    items={[
+      				{
+						iconRef: 'paw-print',
+						text: 'I have two cats, Phoebe and Rowena (Beebs and Bean for short).'     
+					},
+      				{
+						iconRef: 'yarn',
+						text: 'Crochet is my latest fixation, with an army of amigurumi creatures to show for it.'     
+					},
+      				{
+						iconRef: 'books',
+						text: 'My current favourite book is <em>Dungeon Crawler Carl</em> by Matt Dinniman.'     
+					}
+				]}
+			/>
 		</div>
 	</section>
 </Layout>

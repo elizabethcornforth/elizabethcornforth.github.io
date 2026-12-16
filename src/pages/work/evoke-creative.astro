@@ -1,58 +1,24 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
-import { Icon } from "astro-icon/components";
 
 import hero from '../../assets/evoke-creative-cover.webp';
 ---
 
 <Layout title="Evoke Creative | Case Study by Elizabeth Cornforth">
-	<section class="py-2xl bg-cream" data-reveal>
-		<div class="container">
-			<a href="/" class="mb-xs text-sm flex items-center gap-2xs font-semibold leading-none uppercase" data-slide-in>
-				<Icon name="arrow-left" class="flex-none w-4 h-4" />
-				Return home
-			</a>
-
-			<h1 data-slide-in>Evoke Creative</h1>
-
-			<div class="grid grid-cols-1 gap-xl mt-sm md:grid-cols-3">
-				<div class="max-w-[48rem] md:col-span-2" data-slide-in>
-					<p>Website build for a digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences.</p>
+	<CaseStudyHeader
+		title="Evoke Creative" 
+		launchDate="October 2023"
+		role="Lead Developer"
+		technologies="HubSpot"
+		websiteURL="https://www.evoke-creative.com"
+	>
+		<p>Website build for a digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences.</p>
 				
-					<p>Built using a bespoke HubSpot theme.</p>
-				</div>
-
-				<div class="grid grid-cols-2 gap-sm text-sm md:grid-cols-1">
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Launched</p>
-
-						<p>October 2023</p>
-					</div>
-
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Role</p>
-
-						<p>Lead Developer</p>
-					</div>
-
-					<div data-slide-in>
-						<p class="font-semibold leading-none uppercase">Technologies</p>
-
-						<p>HubSpot</p>
-					</div>
-
-					<div data-slide-in>
-						<a href="https://www.evoke-creative.com" class="flex items-center gap-2xs -mt-px font-semibold leading-none uppercase" target="_blank" rel="noopner noreferrer">
-							Visit website
-							<Icon name="arrow-square-out" class="flex-none relative -top-px w-4 h-4" />
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
+		<p>Built using a bespoke HubSpot theme.</p>
+	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">
