@@ -4,7 +4,10 @@ import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
 
-import hero from '../../assets/oqo-cover.webp';
+import homeImg from '../../assets/oqo-home.webp';
+import pdpImg from '../../assets/oqo-pdp.webp';
+import basketImg from '../../assets/oqo-basket.webp';
+import emailImg from '../../assets/oqo-email.webp';
 ---
 
 <Layout title="OQO | Case Study by Elizabeth Cornforth">
@@ -12,17 +15,53 @@ import hero from '../../assets/oqo-cover.webp';
 		title="OQO" 
 		launchDate="October 2026"
 		role="Front End Developer"
-		technologies="Shopify, Klaviyo"
+		technologies="Shopify, Liquid, Klaviyo, Recharge, Quizify"
 		websiteURL="https://oqolife.com"
 	>
-		<p>E-commerce website build for a wellness brand supporting everyday health through a range of functional drinks, sachets and capsules.</p>
+		<p>E-commerce website development for a wellness brand supporting everyday health through a range of functional drinks, sachets and supplements.</p>
 				
-		<p>Built using a custom Shopify theme supported by Klaviyo-powered email flows and campaigns.</p>
+		<p>Developed a e-commerce website built on an extended version of Shopify's Horizon theme, translated from a reusable component library created in collaboration with the UX/UI designer. This included developing bespoke sections and blocks, configuring the store and customising third party app integrations from Recharge and Quizify.</p>
+
+		<p>Supported the brand's email marketing setup through Klaviyo, developing responsive, modular email templates that balanced visual design with deliverability by prioritising native Klaviyo blocks and HTML over image-only approaches.</p>
 	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">
-			<Image src={hero} class="w-full border border-cream rounded-2xl" alt="OQO's homepage" data-slide-in />
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={homeImg} class="w-full border border-cream rounded-2xl" alt="OQO's homepage" />
+
+				<p class="max-w-[48rem]">The homepage highlights the product collections organised by goal, and showcases featured products.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl bg-cream" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={pdpImg} class="w-full border border-cream rounded-2xl" alt="OQO's product page template" />
+
+				<p class="max-w-[48rem]">The product page template features a variant selector and subscription options. Product benefits are prioritised alongside FAQs.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={basketImg} class="w-full border border-cream rounded-2xl" alt="OQO's basket drawer" />
+
+				<p class="max-w-[48rem]">The basket is powered by Recharge and features subscription and related product upsells.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl bg-cream" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={emailImg} class="w-full border border-cream rounded-2xl" alt="OQO's email block library" />
+
+				<p class="max-w-[48rem]">A library of responsive, modular blocks is used to build Klaviyo emails.</p>
+			</div>
 		</div>
 	</section>
 </Layout>

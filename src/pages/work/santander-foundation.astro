@@ -4,25 +4,51 @@ import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
 
-import hero from '../../assets/santander-foundation-cover.webp';
+import homeImg from '../../assets/santander-foundation-home.webp';
+import aboutImg from '../../assets/santander-foundation-about.webp';
+import blocksImg from '../../assets/santander-foundation-blocks.webp';
 ---
 
 <Layout title="Santander UK Foundation | Case Study by Elizabeth Cornforth">
 	<CaseStudyHeader
 		title="Santander UK Foundation" 
-		launchDate="November 2023"
+		launchDate="November 2026"
 		role="Lead Developer"
-		technologies="HubSpot"
+		technologies="WordPress, Block Themes, React, ACF, Gravity Forms"
 		websiteURL="https://santanderfoundation.org.uk"
 	>
 		<p>Website build for a registered charity focused on making the Further Education system fairer for young people.</p>
 				
-		<p>Built using a bespoke WordPress block theme.</p>
+		<p>Collaborated with the UX/UI designer to create a reusable component library, which was translated into a custom WordPress block featuring bespoke Gutenberg blocks developed using React and Advanced Custom Fields (ACF). To simplify ongoing content management for the client, a library of reusable patterns and a dedicated blog template were built alongside providing onboarding guidance.</p>
 	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">
-			<Image src={hero} class="w-full border border-cream rounded-2xl" alt="Santander UK Foundation's homepage" data-slide-in />
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={homeImg} class="w-full border border-cream rounded-2xl" alt="Santander UK Foundation's homepage" />
+
+				<p class="max-w-[48rem]">The homepage features a video hero section, links to the three key focus areas, and a list of the latest articles.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl bg-cream" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={aboutImg} class="w-full border border-cream rounded-2xl" alt="Santander UK Foundation's about page" />
+
+				<p class="max-w-[48rem]">The 'Who We Are' page lists the team, board directors and young advisors. Clicking 'Read More' opens up a modal with more information on each person.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<Image src={blocksImg} class="w-full border border-cream rounded-2xl" alt="Santander UK Foundation's block library" />
+
+				<p class="max-w-[48rem]">A library of reusable blocks was provided alongside a reference page of all options.</p>
+			</div>
 		</div>
 	</section>
 </Layout>

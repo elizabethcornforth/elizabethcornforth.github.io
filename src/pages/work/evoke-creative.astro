@@ -4,7 +4,8 @@ import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
 
-import hero from '../../assets/evoke-creative-cover.webp';
+import homeImg from '../../assets/evoke-creative-cover.webp';
+import retailImg from '../../assets/evoke-creative-cover.webp';
 ---
 
 <Layout title="Evoke Creative | Case Study by Elizabeth Cornforth">
@@ -12,17 +13,33 @@ import hero from '../../assets/evoke-creative-cover.webp';
 		title="Evoke Creative" 
 		launchDate="October 2023"
 		role="Lead Developer"
-		technologies="HubSpot"
+		technologies="HubSpot CMS, HubL"
 		websiteURL="https://www.evoke-creative.com"
 	>
 		<p>Website build for a digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences.</p>
 				
-		<p>Built using a bespoke HubSpot theme.</p>
+		<p>Led website development from initial scoping to delivery, building a bespoke HubSpot theme. This included developing bespoke templates, modules, and sections, including global sections, alongside reusable saved sections that allow the client to easily manage and expand their website.</p>
 	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">
-			<Image src={hero} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's homepage" data-slide-in />
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<!-- <Image src={homeImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's homepage" /> -->
+				<p>[ Homepage image ]</p>
+
+				<p class="max-w-[48rem]">The homepage includes call to actions to key products and solutions, and a carousel of featured projects.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="py-2xl bg-cream" data-reveal>
+		<div class="container">
+			<div class="flex flex-col gap-sm" data-slide-in>
+				<!-- <Image src={retailImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's Retail page" /> -->
+				<p>[ Retail page image ]</p>
+
+				<p class="max-w-[48rem]">The 'Retail' page features a video hero section and an interactive solution diagram.</p>
+			</div>
 		</div>
 	</section>
 </Layout>
