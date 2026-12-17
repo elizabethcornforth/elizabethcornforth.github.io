@@ -4,8 +4,8 @@ import CaseStudyHeader from '../../components/CaseStudyHeader.astro';
 
 import { Image } from 'astro:assets';
 
-import homeImg from '../../assets/evoke-creative-cover.webp';
-import retailImg from '../../assets/evoke-creative-cover.webp';
+import homeImg from '../../assets/evoke-creative-home.webp';
+import solutionImg from '../../assets/evoke-creative-solution.webp';
 ---
 
 <Layout title="Evoke Creative | Case Study by Elizabeth Cornforth">
@@ -18,16 +18,15 @@ import retailImg from '../../assets/evoke-creative-cover.webp';
 	>
 		<p>Website build for a digital solutions provider enhancing retail and hospitality with kiosks, signage and immersive experiences.</p>
 				
-		<p>Led website development from initial scoping to delivery, building a bespoke HubSpot theme. This included developing bespoke templates, modules, and sections, including global sections, alongside reusable saved sections that allow the client to easily manage and expand their website.</p>
+		<p>I led website development from initial scoping through to delivery, building a bespoke HubSpot theme. This included developing custom page templates, modules and sections, alongside global sections and reusable saved sections. The result is a website that is easily managed and expanded upon by the client.</p>
 	</CaseStudyHeader>
 
 	<section class="py-2xl" data-reveal>
 		<div class="container">
 			<div class="flex flex-col gap-sm" data-slide-in>
-				<!-- <Image src={homeImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's homepage" /> -->
-				<p>[ Homepage image ]</p>
+				<Image src={homeImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's homepage" />
 
-				<p class="max-w-[48rem]">The homepage includes call to actions to key products and solutions, and a carousel of featured projects.</p>
+				<p class="max-w-[48rem]">The homepage includes call to actions to key products and solutions alongside a carousel showcase of featured projects.</p>
 			</div>
 		</div>
 	</section>
@@ -35,10 +34,9 @@ import retailImg from '../../assets/evoke-creative-cover.webp';
 	<section class="py-2xl bg-cream" data-reveal>
 		<div class="container">
 			<div class="flex flex-col gap-sm" data-slide-in>
-				<!-- <Image src={retailImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's Retail page" /> -->
-				<p>[ Retail page image ]</p>
+				<Image src={solutionImg} class="w-full border border-cream rounded-2xl" alt="Evoke Creative's Retail page" />
 
-				<p class="max-w-[48rem]">The 'Retail' page features a video hero section and an interactive solution diagram.</p>
+				<p class="max-w-[48rem]">The solution pages feature video hero sections, supported by interactive diagrams that showcase and explain the technology.</p>
 			</div>
 		</div>
 	</section>
