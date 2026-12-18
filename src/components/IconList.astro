@@ -8,7 +8,7 @@ const { items = [] } = Astro.props;
     {items.map((item) => (
         <li class="flex gap-3" data-slide-in>
             <div class="flex-none flex items-center justify-center -mt-px w-8 h-8 rounded-full bg-pink">
-                <Icon name={item.iconRef} class="w-5 h-5 text-cream" />
+                <Icon name={item.iconRef} class="w-5 h-5 text-stone" />
             </div>
 
             <p set:html={item.text} />
